@@ -1,0 +1,4 @@
+# Railway için Python bağımlılık dosyası
+# Şimdilik boş bırakıyoruz. İhtiyaç duyduğun paketleri
+# buraya tek tek satır satır ekleyebilirsin, örneğin:
+# requests
